@@ -59,3 +59,64 @@ button {
 button:hover {
     background: #141e30;
 }
+
+/* Tablet */
+@media (max-width: 768px) {
+  .container {
+    width: 90%;
+    padding: 25px;
+  }
+
+  h1 {
+    font-size: 32px;
+  }
+
+  #quote {
+    font-size: 18px;
+    line-height: 1.5;
+  }
+
+  #author {
+    font-size: 16px;
+  }
+
+  button {
+    padding: 12px 24px;
+    font-size: 15px;
+  }
+}
+
+
+/* Mobile */
+@media (max-width: 480px) {
+  body {
+    padding: 20px;
+  }
+
+  .container {
+    width: 100%;
+    padding: 20px;
+    border-radius: 12px;
+  }
+
+  h1 {
+    font-size: 26px;
+    margin-bottom: 15px;
+  }
+
+  #quote {
+    font-size: 16px;
+    line-height: 1.4;
+    margin-bottom: 12px;
+  }
+
+  #author {
+    font-size: 14px;
+  }
+
+  button {
+    width: 100%;
+    padding: 14px;
+    font-size: 15px;
+  }
+}
